@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Специальное предложение</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f5f7fa, #d7e1ec);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    /* Карточка */
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 350px;
+
+      animation: cardAnimation 3s ease-in-out infinite;
+    }
+
+    /* Заголовок */
+    h1 {
+      font-size: 32px;
+      color: #222;
+
+      animation: titleAnimation 2s infinite alternate;
+    }
+
+    /* Текст */
+    p {
+      font-size: 18px;
+      color: #555;
+      margin: 20px 0;
+
+      animation: textAnimation 2s ease forwards;
+    }
+
+    /* Кнопка */
+    button {
+      padding: 14px 28px;
+      border: none;
+      border-radius: 12px;
+      background: #ff5e57;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: 0.3s;
+
+      animation: buttonAnimation 1.5s infinite alternate;
+    }
+
+    /* Эффект при наведении */
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(255, 94, 87, 0.7);
+    }
+
+    /* 1. Качание карточки */
+    @keyframes cardAnimation {
+      0% {
+        transform: translateY(0px) rotate(0deg);
+      }
+      50% {
+        transform: translateY(-10px) rotate(2deg);
+      }
+      100% {
+        transform: translateY(0px) rotate(-2deg);
+      }
+    }
+
+    /* 2. Пульсация заголовка */
+    @keyframes titleAnimation {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: scale(1.1);
+        opacity: 0.7;
+      }
+    }
+
+    /* 3. Появление текста сверху вниз */
+    @keyframes textAnimation {
+      0% {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* 4. Анимация кнопки */
+    @keyframes buttonAnimation {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(-5px);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Специальное предложение!</h1>
+
+    <p>
+      Только сегодня — скидка 50% на все товары!
+    </p>
+
+    <button>Купить сейчас</button>
+  </div>
+
+</body>
+</html>
